@@ -1,0 +1,8 @@
+{
+  "name": "MoonYetis FB Tracker",
+  "description": "Real-time activity and analysis tracker for Fractal Bitcoin ($FB) UTXOs, balances, flows, top holders, and live mempool transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
